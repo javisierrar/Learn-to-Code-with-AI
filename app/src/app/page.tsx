@@ -4,7 +4,7 @@ export default function Home() {
   return (
     <div className="flex min-h-[60vh] flex-col items-center justify-center text-center">
       <h1 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">
-        Learn to Code with AI
+        Learn to Code with Mr Beck
       </h1>
       <p className="mt-4 text-lg text-gray-500">
         Your full-stack training template is running. Let&apos;s get started.
